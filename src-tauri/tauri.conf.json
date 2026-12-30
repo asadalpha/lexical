@@ -1,0 +1,16 @@
+{
+  "productName": "Lexical",
+  "version": "0.1.0",
+  "identifier": "app.winflow.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "title": "Lexical", "width": 980, "height": 760, "minWidth": 520, "minHeight": 420, "transparent": true, "theme": "Dark", "windowEffects": { "effects": ["acrylic"], "color": "#111111B8" } }],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": { "active": false, "icon": ["icons/lexical.ico"] }
+}

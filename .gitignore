@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+.tools/
+rustup-init.exe
+*.wav
+.env*
+
+# Local planning drafts and retired artwork
+/docs/implementation.MD
+/docs/project-plan.md
+/docs/validation.md
+/docs/winflow-icon.png
+/assets/winflow-glass-icon.png
+/src-tauri/icons/winflow-glass.ico

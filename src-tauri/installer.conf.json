@@ -1,0 +1,14 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": {
+      "../.tools/rewrite/": "rewrite/",
+      "../.tools/installer-crt/": "./"
+    },
+    "windows": {
+      "nsis": { "installMode": "currentUser" },
+      "webviewInstallMode": { "type": "offlineInstaller" }
+    }
+  }
+}

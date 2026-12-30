@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lexical is offline dictation for Windows. Hold Right Ctrl to speak, then release to type in the app you already use.">
+  <meta name="theme-color" content="#f8f9fc">
+  <title>Lexical — Speak it. See it in text.</title>
+  <link rel="icon" href="./lexical-icon.png">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="dock" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Lexical home"><img src="./lexical-icon.png" alt="" width="33" height="33">Lexical</a>
+      <div class="dock-links">
+        <a href="#demo">Demo</a>
+        <a href="#features">Features</a>
+      </div>
+      <a class="dock-install" href="#setup">Install <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <p class="eyebrow">Offline dictation for Windows</p>
+      <h1 id="title">Speak it. <span class="headline-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><br>See it in text.</h1>
+      <p class="hero-description">Hold Right Ctrl to talk. Release to type in the app you’re already using.</p>
+      <div class="actions">
+        <a class="button primary" href="#setup">Install on Windows <span aria-hidden="true">↘</span></a>
+        <a class="button secondary" href="#demo">Try the demo <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="demo-section wrap" id="demo" aria-labelledby="demo-title">
+      <div class="demo-stage" data-state="ready">
+        <img class="stage-art" src="./demo-glass.webp" alt="" width="1536" height="1024">
+        <div class="stage-label">
+          <h2 id="demo-title">Try a dictation</h2>
+          <p>Uses sample text. No microphone access.</p>
+        </div>
+        <div class="editor">
+          <div class="editor-top">
+            <div class="editor-title"><img src="./lexical-icon.png" alt="" width="25" height="25"> Text preview</div>
+            <div class="examples" role="group" aria-label="Dictation examples" hidden>
+              <button type="button" data-example="notes" aria-pressed="true">Notes</button>
+              <button type="button" data-example="email" aria-pressed="false">Email</button>
+              <button type="button" data-example="chat" aria-pressed="false">Chat</button>
+            </div>
+          </div>
+          <div class="editor-body">
+            <p class="document-title" id="document-title">Project notes</p>
+            <p class="transcript" id="transcript" aria-live="polite">I’ll send the revised notes this afternoon.</p>
+          </div>
+          <div class="editor-bottom">
+            <span class="demo-status" id="demo-status" role="status">Ready</span>
+            <button class="hold-button" type="button" aria-pressed="false" aria-label="Hold to try dictation" hidden>
+              <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="hold-label" aria-hidden="true">Hold to try</span>
+            </button>
+            <span class="keyboard-cue">In Lexical <kbd>Right Ctrl</kbd></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <h2 id="features-title">Your voice. Your words.</h2>
+        <p>Dictate locally and keep the way you speak. Lexical can tidy grammar and punctuation before inserting your text.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature feature-local">
+          <div class="feature-copy">
+            <h3>Runs on your PC</h3>
+            <p>Whisper and Parakeet transcribe on-device. The default offline mode works without an account or internet connection.</p>
+          </div>
+          <div class="model-list" aria-label="Offline speech models">
+            <div class="model-row"><span class="model-symbol" aria-hidden="true">≈</span><div><strong>Whisper Base</strong><small>Included in the installer</small></div><span class="model-state">Default</span></div>
+            <div class="model-row"><span class="model-symbol model-alt" aria-hidden="true">◒</span><div><strong>Parakeet</strong><small>Optional local model</small></div></div>
+          </div>
+        </article>
+        <article class="feature feature-output">
+          <div class="feature-copy">
+            <h3>Small edits, same wording</h3>
+            <p>Use local cleanup for grammar and punctuation, or choose raw output when every word matters.</p>
+          </div>
+          <div class="edit-sample" aria-label="Punctuation and capitalization example">
+            <div><small>Before</small><p>please send it tomorrow morning</p></div>
+            <div><small>After</small><p><mark>P</mark>lease send it tomorrow morning<mark>.</mark></p></div>
+          </div>
+        </article>
+      </div>
+      <div class="extras">
+        <article><h3>Custom vocabulary</h3><p>Add names, terms, and common mishearings so Lexical can spell them the way you expect.</p></article>
+        <article><h3>Optional local history</h3><p>Keep transcripts on your PC so you can find, copy, or delete them later.</p></article>
+      </div>
+    </section>
+
+    <section class="install wrap" id="setup" aria-labelledby="setup-title">
+      <div class="install-panel">
+        <div class="install-intro">
+          <img src="./lexical-icon.png" alt="" width="63" height="63">
+          <h2 id="setup-title">Install Lexical</h2>
+          <p>Windows x64. The setup EXE includes Whisper, local grammar cleanup, and WebView2.</p>
+          <a class="button download" id="local-installer" download hidden>Get the setup EXE <span aria-hidden="true">↓</span></a>
+          <a class="button download" id="build-link" href="https://github.com/asadalpha/lexical#build">Build from source <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="install-instructions">
+          <ol>
+            <li>Open the setup EXE and launch Lexical from Start.</li>
+            <li>Under <strong>General</strong>, choose your input and select <strong>Test mic</strong>.</li>
+            <li>Enable dictation, focus Notepad, and hold <kbd>Right Ctrl</kbd> while you speak.</li>
+          </ol>
+          <details class="command-install">
+            <summary>Install from Command Prompt</summary>
+            <p>Run this from the folder containing the setup file.</p>
+            <pre><code>start "" /wait "Lexical_0.1.0_x64-setup.exe" /S</code></pre>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="#"><img src="./lexical-icon.png" alt="" width="26" height="26">Lexical</a>
+    <a href="#">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+  <script src="./site.js" defer></script>
+</body>
+</html>
